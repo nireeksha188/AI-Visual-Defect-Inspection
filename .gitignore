@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset
+ml/dataset/
+
+# Model weights
+*.pth
+*.pt
+
+# Uploads
+backend/uploads/
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
